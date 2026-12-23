@@ -165,13 +165,13 @@ footer{margin-top:42px;text-align:center;font-size:10.5px;opacity:.48;letter-spa
     <div class="hero-kpi sand">
       <div class="hk-l">Расходы 2026</div>
       <div class="hk-v">42,69 млн ₽</div>
-      <div class="hk-d neu"><span>без погашения займа</span></div>
+      <div class="hk-d neu"><span>безнал и наличные</span></div>
       <div class="hk-spark"><canvas id="sparkExp"></canvas></div>
     </div>
     <div class="hero-kpi alarm">
       <div class="hk-l">Сальдо 2026</div>
       <div class="hk-v">−2,64 млн ₽</div>
-      <div class="hk-d neu"><span>доходы минус расходы, до займа</span></div>
+      <div class="hk-d neu"><span>доходы минус расходы</span></div>
       <div class="hk-spark"><canvas id="sparkRes"></canvas></div>
     </div>
     <div class="hero-kpi alarm">
@@ -186,7 +186,7 @@ footer{margin-top:42px;text-align:center;font-size:10.5px;opacity:.48;letter-spa
 <section class="main-chart glass">
   <div class="mc-head">
     <h3>Доходы и расходы по месяцам, ₽</h3>
-    <div class="legend"><i style="background:#FF8A4C"></i>Доходы<i style="background:#B7BABD"></i>Расходы без займа<i style="background:rgba(255,255,255,.3)"></i>бледные — оценка</div>
+    <div class="legend"><i style="background:#FF8A4C"></i>Доходы<i style="background:#B7BABD"></i>Расходы<i style="background:rgba(255,255,255,.3)"></i>бледные — оценка</div>
   </div>
   <div class="mc-wrap"><canvas id="cMain"></canvas></div>
 </section>
@@ -194,10 +194,10 @@ footer{margin-top:42px;text-align:center;font-size:10.5px;opacity:.48;letter-spa
 <h2>Ключевые показатели</h2>
 <div class="grid g6">
   <div class="glass kpi ">
-    <div class="k-l">Сальдо после займа</div>
-    <div class="k-v">−4,17 млн ₽</div>
+    <div class="k-l">Точка безубыточности</div>
+    <div class="k-v">45,29 млн ₽</div>
     
-    <div class="k-s">займ погашен 1,53 млн ₽ в янв–мар</div>
+    <div class="k-s">доходов в год при текущей доле переменных</div>
   </div>
   <div class="glass kpi ">
     <div class="k-l">Постоянные расходы</div>
@@ -231,13 +231,13 @@ footer{margin-top:42px;text-align:center;font-size:10.5px;opacity:.48;letter-spa
   </div>
 </div>
 
-<h2>2026 по месяцам <span>— сальдо до погашения займа</span></h2>
+<h2>2026 по месяцам <span>— доходы минус расходы</span></h2>
 <div class="grid g2">
   <div class="glass card"><h3>Сальдо месяца</h3>
     <div class="note">Доходы минус расходы. Зелёный — плюс, красный — минус.</div>
     <div class="cw"><canvas id="cRes"></canvas></div></div>
   <div class="glass card"><h3>Сальдо нарастающим итогом</h3>
-    <div class="note">Пунктир — с учётом погашения займа в январе–марте.</div>
+    <div class="note">Сумма сальдо с начала года.</div>
     <div class="cw"><canvas id="cCum"></canvas></div></div>
 </div>
 
@@ -311,17 +311,17 @@ footer{margin-top:42px;text-align:center;font-size:10.5px;opacity:.48;letter-spa
 
 <h2>Что это значит</h2>
 <div>
-    <div class="ins bad"><b>Сальдо 2026 — −2,64 млн ₽</b> до погашения займа: доходы 40,06 млн ₽, расходы 42,69 млн ₽. С учётом займа (1,53 млн ₽ в январе–марте) — −4,17 млн ₽. В плюс вышли 3 месяца из 12, самый тяжёлый — август (−0,97 млн ₽).</div>
+    <div class="ins bad"><b>Сальдо 2026 — −2,64 млн ₽</b>: доходы 40,06 млн ₽, расходы 42,69 млн ₽. В плюс вышли 3 месяца из 12, самый тяжёлый — август (−0,97 млн ₽).</div>
     <div class="ins warn"><b>Выручка Yclients ▲ 8.4% к 2025</b>, но рост весь в начале года: 1 кв. +30%, 2 кв. +7%, 3 кв. +6%, 4 кв. −7%. К концу года клуб зарабатывает меньше, чем год назад.</div>
     <div class="ins good"><b>Растут:</b> персональные тренировки (+32%), группы (+61%), детское направление (+25%), клубные мероприятия (+102%), ещё новичок (×35), сертификаты и депозиты (+116%).</div>
     <div class="ins bad"><b>Падают:</b> вводные занятия (−34%), прокат и товары (−37%), турниры (−28%). Это поток новых и разовых гостей — без него нет будущих абонементов.</div>
     <div class="ins good"><b>Загрузка кортов 49%</b> против 45% в 2025. Glass-корты загружены в 1,7 раза слабее ASB: 33% против 57%. Плотнее всего — Пн 20:00 (88%), Пн 19:00 (88%), Ср 19:00 (88%).</div>
     <div class="ins bad"><b>2027 без изменений — −3,33 млн ₽.</b> Доходы 39,29 млн ₽, расходы 42,61 млн ₽. В минусе 10 мес.: январь, февраль, апрель, май, июнь, июль, август, сентябрь, октябрь, декабрь. План мероприятий по месяцам — в таблице выше.</div>
-    <div class="ins neu"><b>Что оценка, а что факт.</b> Доходы январь–ноябрь — факт, декабрь — оценка. Расходы январь–март — факт, с апреля часть статей — оценка по нормативам. В 2027 платежи по займу не заложены: графика пока нет.</div>
+    <div class="ins neu"><b>Что оценка, а что факт.</b> Доходы январь–ноябрь — факт, декабрь — оценка. Расходы январь–март — факт, с апреля часть статей — оценка по нормативам. </div>
 </div>
 
 <footer>
-  S.Q. Analytics · сгенерировано автоматически · источник: Google-таблица «Фин модель сквош клуба», выгрузка 23.12.2026 11:53
+  S.Q. Analytics · сгенерировано автоматически · источник: Google-таблица «Фин модель сквош клуба», выгрузка 23.12.2026 11:58
 </footer>
 </div>
 <script>
@@ -354,7 +354,7 @@ spark('sparkRes27',[-696473, -337601, 51318, -33597, -291856, -432518, -361217, 
 new Chart(document.getElementById('cMain'),{type:'bar',
   data:{labels:L,datasets:[
     {label:'Доходы',data:[3114997, 3327869, 4084399, 3987639, 3296837, 2771463, 3345791, 2481140, 3090779, 3519819, 3553929, 3484396],backgroundColor:L.map((_,i)=>COP+(ESTI[i]?'55':'CC')),borderColor:COP,borderWidth:1,borderRadius:5},
-    {label:'Расходы без займа',data:[3016473, 3725108, 3501694, 3805044, 3587171, 3481398, 3616480, 3447736, 3522591, 3656382, 3765063, 3569018],backgroundColor:L.map((_,i)=>SKY+(ESTE[i]?'45':'B3')),borderColor:SKY,borderWidth:1,borderRadius:5}]},
+    {label:'Расходы',data:[3016473, 3725108, 3501694, 3805044, 3587171, 3481398, 3616480, 3447736, 3522591, 3656382, 3765063, 3569018],backgroundColor:L.map((_,i)=>SKY+(ESTE[i]?'45':'B3')),borderColor:SKY,borderWidth:1,borderRadius:5}]},
   options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
     plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.dataset.label+': '+rub(c.parsed.y)+((c.datasetIndex===0?ESTI:ESTE)[c.dataIndex]?' (оценка)':'')}}},
     scales:{x:GR,y:{...MT,beginAtZero:true}}}});
@@ -370,9 +370,8 @@ signBars('cRes27',[-696473, -337601, 51318, -33597, -291856, -432518, -361217, -
 
 new Chart(document.getElementById('cCum'),{type:'line',
   data:{labels:L,datasets:[
-    {label:'До займа',data:[98524, -298716, 283989, 466583, 176250, -533686, -804375, -1770971, -2202783, -2339346, -2550480, -2635102],borderColor:COP,borderWidth:2.6,pointRadius:3,pointBackgroundColor:COP,tension:.3,fill:true,
-      backgroundColor:(c)=>{const h=c.chart.height||300;const a=c.chart.ctx.createLinearGradient(0,0,0,h);a.addColorStop(0,COP+'00');a.addColorStop(1,COP+'4A');return a;}},
-    {label:'После займа',data:[-501476, -1328716, -1246011, -1063416, -1353750, -2063685, -2334374, -3300970, -3732782, -3869345, -4080479, -4165101],borderColor:SAND+'CC',borderWidth:2,borderDash:[5,4],pointRadius:0,tension:.3,fill:false}]},
+    {label:'Сальдо',data:[98524, -298716, 283989, 466583, 176250, -533686, -804375, -1770971, -2202783, -2339346, -2550480, -2635102],borderColor:COP,borderWidth:2.6,pointRadius:3,pointBackgroundColor:COP,tension:.3,fill:true,
+      backgroundColor:(c)=>{const h=c.chart.height||300;const a=c.chart.ctx.createLinearGradient(0,0,0,h);a.addColorStop(0,COP+'00');a.addColorStop(1,COP+'4A');return a;}}]},
   options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
     plugins:{tooltip:{callbacks:{label:c=>c.dataset.label+': '+rub(c.parsed.y)}}},scales:{x:GR,y:MT}}});
 
